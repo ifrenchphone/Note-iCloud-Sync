@@ -1,0 +1,10 @@
+--- !tapi-tbd-v3
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+current-version: 1.0.0
+compatibility-version: 1.0.0
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _wap_stub_CoreFoundation ]
+...

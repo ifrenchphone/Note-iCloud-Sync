@@ -1,0 +1,10 @@
+--- !tapi-tbd-v3
+archs:           [ armv7 ]
+platform:        ios
+install-name:    /usr/lib/libz.1.dylib
+current-version: 1.2.5
+compatibility-version: 1.0.0
+exports:
+  - archs:       [ armv7 ]
+    symbols:     [ _wap_stub_z ]
+...
